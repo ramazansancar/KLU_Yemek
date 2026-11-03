@@ -1,5 +1,173 @@
 [
   {
+    "id": "4378",
+    "title": "PAZARTESİ",
+    "aciklama": "ŞEHRİYE ÇORBA,\nNOHUT,\nPİRİNÇ PİLAVI,\nTURŞU",
+    "start": "2026-11-30 00:00:00",
+    "end": "2026-11-30 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4377",
+    "title": "CUMA",
+    "aciklama": "TARHANA ÇORBA,\nTAS KEBABI,\nPİRİNÇ PİLAVI,\nBİSKÜVİLİ PASTA",
+    "start": "2026-11-27 00:00:00",
+    "end": "2026-11-27 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4376",
+    "title": "PERŞEMBE",
+    "aciklama": "MERCİMEK ÇORBA,\nKIYMALI BEZELYE,\nBULGUR PİLAVI,\nKOMPOSTO",
+    "start": "2026-11-26 00:00:00",
+    "end": "2026-11-26 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4375",
+    "title": "ÇARŞAMBA",
+    "aciklama": "EZOGELİN ÇORBA,\nDAĞ KEKİKLİ TAVUK,\nMAKARNA,\nMEYVE",
+    "start": "2026-11-25 00:00:00",
+    "end": "2026-11-25 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4374",
+    "title": "SALI",
+    "aciklama": "DÜĞÜN ÇORBA,\nİZMİR KÖFTE,\nPİRİNÇ PİLAVI,\nYOĞURT,",
+    "start": "2026-11-24 00:00:00",
+    "end": "2026-11-24 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4373",
+    "title": "PAZARTESİ",
+    "aciklama": "YAYLA ÇORBA,\nTAVUK DÖNER VE SALATA,\n MAKARNA,\nAYRAN",
+    "start": "2026-11-23 00:00:00",
+    "end": "2026-11-23 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4372",
+    "title": "CUMA",
+    "aciklama": "YOĞURT ÇORBA,\nORMAN KEBABI,\nBÖREK,\nAYRAN",
+    "start": "2026-11-20 00:00:00",
+    "end": "2026-11-20 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4371",
+    "title": "PERŞEMBE",
+    "aciklama": "MERCİMEK ÇORBA,\nKIYMALI TAZE FASULYE,\nPİRİNÇ PİLAVI,\nKADAYIFLI MUHALLEBİ",
+    "start": "2026-11-19 00:00:00",
+    "end": "2026-11-19 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4370",
+    "title": "ÇARŞAMBA",
+    "aciklama": "EZOGELİN ÇORBA,\nKURU KÖFTE VE ELMA DİLİM PATATES\nSOSLU MAKARNA,\nMEYVE",
+    "start": "2026-11-18 00:00:00",
+    "end": "2026-11-18 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4369",
+    "title": "SALI",
+    "aciklama": "SEBZE ÇORBA,\nÇITIR TAVUK VE ELMA DİLİM PATATES,\nŞEH. PİRİNÇ PİLAVI,\nAYRAN",
+    "start": "2026-11-17 00:00:00",
+    "end": "2026-11-17 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4368",
+    "title": "PAZARTESİ",
+    "aciklama": "DOMATES ÇORBA,\nYEŞİL MERCİMEK,\nFIRIN MAKARNA,\nTAHİNLİ HAYRABOLU TATLISI",
+    "start": "2026-11-16 00:00:00",
+    "end": "2026-11-16 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4367",
+    "title": "CUMA",
+    "aciklama": "MISIR ÇORBA,\nKAĞIT KEBABI,\nPİRİNÇ PİLAVI,\nİRMİK TATLISI",
+    "start": "2026-11-13 00:00:00",
+    "end": "2026-11-13 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4366",
+    "title": "PERŞEMBE",
+    "aciklama": "MERCİMEK ÇORBA,\nKIYMALI BEŞAMEL SOSLU KARNABAHAR,\nBULGUR PİLAVI,\nPUDİNG",
+    "start": "2026-11-12 00:00:00",
+    "end": "2026-11-12 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4365",
+    "title": "ÇARŞAMBA",
+    "aciklama": "EZOGELİN ÇORBA,\nROSTO KÖFTE VE PATATES PÜRESİ,\nGARNİTÜRLÜ PİRİNÇ PİLAVI,\nYOĞURT",
+    "start": "2026-11-11 00:00:00",
+    "end": "2026-11-11 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4364",
+    "title": "SALI",
+    "aciklama": "SEBZE ÇORBA,\nTAVUK TANTUNİ VE LAVAŞ,\nMAKARNA,\nAYRAN",
+    "start": "2026-11-10 00:00:00",
+    "end": "2026-11-10 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4363",
+    "title": "PAZARTESİ",
+    "aciklama": "DÜĞÜN ÇORBA,\nKURU FASULYE,\nŞEH. PİRİNÇ PİLAVI,\nTURŞU",
+    "start": "2026-11-09 00:00:00",
+    "end": "2026-11-09 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4362",
+    "title": "CUMA",
+    "aciklama": "DÜĞÜN ÇORBA,\nBAHÇIVAN KEBABI,\nBULGUR PİLAVI,\nYOĞURT",
+    "start": "2026-11-06 00:00:00",
+    "end": "2026-11-06 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4361",
+    "title": "PERŞEMBE",
+    "aciklama": "MERCİMEK ÇORBA,\nKIYMALI ISPANAK GRATEN,\nERİŞTE,\nSÜTLÜ TATLI",
+    "start": "2026-11-05 00:00:00",
+    "end": "2026-11-05 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4360",
+    "title": "ÇARŞAMBA",
+    "aciklama": "DOMATESLİ ŞEHRİYE ÇORBA,\nTAVUK ŞİŞ VE ELMA DİLİM PATATES,\nŞEH PİRİNÇ PİLAVI,\nMEYVE",
+    "start": "2026-11-04 00:00:00",
+    "end": "2026-11-04 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4359",
+    "title": "SALI",
+    "aciklama": "YAYLA ÇORBA,\nHAMBURGER,\nPATATES KIZARTMASI,\nAYRAN",
+    "start": "2026-11-03 00:00:00",
+    "end": "2026-11-03 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4358",
+    "title": "PAZARTESİ",
+    "aciklama": "TARHANA ÇORBA,\nTAVUK DÖNER VE SALATA,\nPİRİNÇ PİLAVI,\nYOĞURT",
+    "start": "2026-11-02 00:00:00",
+    "end": "2026-11-02 00:00:00",
+    "allDay": "1"
+  },
+  {
     "id": "4357",
     "title": "PERŞEMBE",
     "aciklama": "EZOGELİN ÇORBA,\nTÜRLÜ,\nFIRIN MAKARNA,\nSÜTLÜ TATLI",

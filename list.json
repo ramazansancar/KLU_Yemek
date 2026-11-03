@@ -1,102 +1,107 @@
 [
   {
-    "day": "PERŞEMBE",
-    "date": "2026-10-01",
-    "content": "EZOGELİN ÇORBA,\nTÜRLÜ,\nFIRIN MAKARNA,\nSÜTLÜ TATLI"
-  },
-  {
-    "day": "CUMA",
-    "date": "2026-10-30",
-    "content": "EZOGELİN ÇORBA,\nŞİNİTZEL SALATA,\nSOSLU MAKARNA,\nAYRAN"
-  },
-  {
-    "day": "SALI",
-    "date": "2026-10-27",
-    "content": "MERCİMEK ÇORBA,\nİZMİR KÖFTE,\nSOSLU MAKARNA,\nMEYVE"
-  },
-  {
     "day": "PAZARTESİ",
-    "date": "2026-10-26",
-    "content": "DÜĞÜN ÇORBA,\nNOHUT,\nŞEHRİYELİ PİRİNÇ PİLAVI,\nİRMİK HELVA"
+    "date": "2026-11-30",
+    "content": "ŞEHRİYE ÇORBA,\nNOHUT,\nPİRİNÇ PİLAVI,\nTURŞU"
   },
   {
     "day": "CUMA",
-    "date": "2026-10-23",
-    "content": "TARHANA ÇORBA,\nANKARA TAVA,\nYOĞURTLU KARIŞIK KIZARTMA,\nMEYVE"
+    "date": "2026-11-27",
+    "content": "TARHANA ÇORBA,\nTAS KEBABI,\nPİRİNÇ PİLAVI,\nBİSKÜVİLİ PASTA"
   },
   {
     "day": "PERŞEMBE",
-    "date": "2026-10-22",
-    "content": "MERCİMEK ÇORBA,\nETLİ YAZ TÜRLÜSÜ,\nBULGUR PİLAVI,\nSÜTLÜ TATLI"
+    "date": "2026-11-26",
+    "content": "MERCİMEK ÇORBA,\nKIYMALI BEZELYE,\nBULGUR PİLAVI,\nKOMPOSTO"
   },
   {
     "day": "ÇARŞAMBA",
-    "date": "2026-10-21",
-    "content": "EZOGELİN ÇORBA,\nFIRINDA BEŞAMEL SOSLU SEBZELİ TAVUK,\nPİRİNÇ PİLAVI,\nYOĞURT"
+    "date": "2026-11-25",
+    "content": "EZOGELİN ÇORBA,\nDAĞ KEKİKLİ TAVUK,\nMAKARNA,\nMEYVE"
   },
   {
     "day": "SALI",
-    "date": "2026-10-20",
-    "content": "DOMATESLİ ŞEHRİYE ÇORBA,\nHAMBURGER,\nPATATES KIZARTMASI,\nAYRAN"
+    "date": "2026-11-24",
+    "content": "DÜĞÜN ÇORBA,\nİZMİR KÖFTE,\nPİRİNÇ PİLAVI,\nYOĞURT,"
   },
   {
     "day": "PAZARTESİ",
-    "date": "2026-10-19",
-    "content": "YAYLA ÇORBA,\nTAVUK DÖNER SALATA,\n MAKARNA,\nREVANİ"
+    "date": "2026-11-23",
+    "content": "YAYLA ÇORBA,\nTAVUK DÖNER VE SALATA,\n MAKARNA,\nAYRAN"
   },
   {
     "day": "CUMA",
-    "date": "2026-10-16",
+    "date": "2026-11-20",
     "content": "YOĞURT ÇORBA,\nORMAN KEBABI,\nBÖREK,\nAYRAN"
   },
   {
     "day": "PERŞEMBE",
-    "date": "2026-10-15",
-    "content": "MERCİMEK ÇORBA,\nKIYMALI BEZELYE,\nPİRİNÇ PİLAVI,\nSÜTLÜ TATLI"
+    "date": "2026-11-19",
+    "content": "MERCİMEK ÇORBA,\nKIYMALI TAZE FASULYE,\nPİRİNÇ PİLAVI,\nKADAYIFLI MUHALLEBİ"
   },
   {
     "day": "ÇARŞAMBA",
-    "date": "2026-10-14",
-    "content": "EZOGELİN ÇORBA,\nTAVUK DÖNER,\nERİŞTE,\nYOĞURT"
+    "date": "2026-11-18",
+    "content": "EZOGELİN ÇORBA,\nKURU KÖFTE VE ELMA DİLİM PATATES\nSOSLU MAKARNA,\nMEYVE"
   },
   {
     "day": "SALI",
-    "date": "2026-10-13",
-    "content": "SEBZE ÇORBA,\nHASANPAŞA KÖFTE,\nMISIRLI PİRİNÇ PİLAVI,\nAYRAN"
+    "date": "2026-11-17",
+    "content": "SEBZE ÇORBA,\nÇITIR TAVUK VE ELMA DİLİM PATATES,\nŞEH. PİRİNÇ PİLAVI,\nAYRAN"
   },
   {
     "day": "PAZARTESİ",
-    "date": "2026-10-12",
-    "content": "DOMATES ÇORBA,\nPİLİÇ KEBAP LAVAŞ VE SALATA,\nMAKARNA,\nHAYRABOLU TATLI"
+    "date": "2026-11-16",
+    "content": "DOMATES ÇORBA,\nYEŞİL MERCİMEK,\nFIRIN MAKARNA,\nTAHİNLİ HAYRABOLU TATLISI"
   },
   {
     "day": "CUMA",
-    "date": "2026-10-09",
-    "content": "DOMATESLİ ŞEHRİYE ÇORBA,\nBALIK VE SALATA,\nFASULYE PİYAZI,\nTAHİN HELVA"
+    "date": "2026-11-13",
+    "content": "MISIR ÇORBA,\nKAĞIT KEBABI,\nPİRİNÇ PİLAVI,\nİRMİK TATLISI"
   },
   {
     "day": "PERŞEMBE",
-    "date": "2026-10-08",
-    "content": "MERCİMEK ÇORBA,\nKIYMALI ISPANAK GRATEN,\nBÖREK,\nSÜTLÜ TATLI"
+    "date": "2026-11-12",
+    "content": "MERCİMEK ÇORBA,\nKIYMALI BEŞAMEL SOSLU KARNABAHAR,\nBULGUR PİLAVI,\nPUDİNG"
   },
   {
     "day": "ÇARŞAMBA",
-    "date": "2026-10-07",
-    "content": "YAYLA ÇORBA,\nKÖRİ SOSLU TAVUK,\nERİŞTE,\nMEYVE"
+    "date": "2026-11-11",
+    "content": "EZOGELİN ÇORBA,\nROSTO KÖFTE VE PATATES PÜRESİ,\nGARNİTÜRLÜ PİRİNÇ PİLAVI,\nYOĞURT"
   },
   {
     "day": "SALI",
-    "date": "2026-10-06",
-    "content": "TARHANA ÇORBA,\nHAMBURGER,\nPATATES KIZARTMASI,\nAYRAN"
+    "date": "2026-11-10",
+    "content": "SEBZE ÇORBA,\nTAVUK TANTUNİ VE LAVAŞ,\nMAKARNA,\nAYRAN"
   },
   {
     "day": "PAZARTESİ",
-    "date": "2026-10-05",
-    "content": "DÜĞÜN  ÇORBA,\nTAVUK ARNAVUT CİĞERİ,\nPİRİNÇ PİLAVI,\nYOĞURT"
+    "date": "2026-11-09",
+    "content": "DÜĞÜN ÇORBA,\nKURU FASULYE,\nŞEH. PİRİNÇ PİLAVI,\nTURŞU"
   },
   {
     "day": "CUMA",
-    "date": "2026-10-02",
-    "content": "MANTAR ÇORBA,\nTAS KEBABI,\nPİRİNÇ PİLAVI,\nBİSKÜVİLİ PASTA"
+    "date": "2026-11-06",
+    "content": "DÜĞÜN ÇORBA,\nBAHÇIVAN KEBABI,\nBULGUR PİLAVI,\nYOĞURT"
+  },
+  {
+    "day": "PERŞEMBE",
+    "date": "2026-11-05",
+    "content": "MERCİMEK ÇORBA,\nKIYMALI ISPANAK GRATEN,\nERİŞTE,\nSÜTLÜ TATLI"
+  },
+  {
+    "day": "ÇARŞAMBA",
+    "date": "2026-11-04",
+    "content": "DOMATESLİ ŞEHRİYE ÇORBA,\nTAVUK ŞİŞ VE ELMA DİLİM PATATES,\nŞEH PİRİNÇ PİLAVI,\nMEYVE"
+  },
+  {
+    "day": "SALI",
+    "date": "2026-11-03",
+    "content": "YAYLA ÇORBA,\nHAMBURGER,\nPATATES KIZARTMASI,\nAYRAN"
+  },
+  {
+    "day": "PAZARTESİ",
+    "date": "2026-11-02",
+    "content": "TARHANA ÇORBA,\nTAVUK DÖNER VE SALATA,\nPİRİNÇ PİLAVI,\nYOĞURT"
   }
 ]
