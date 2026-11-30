@@ -1,5 +1,37 @@
 [
   {
+    "id": "4382",
+    "title": "CUMA",
+    "aciklama": "DOMATES ÇORBA,\nANKARA TAVA,\nYOĞURTLU KARIŞIK KIZARTMA,\nTAHİN HELVA\n",
+    "start": "2026-12-04 00:00:00",
+    "end": "2026-12-04 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4381",
+    "title": "PERŞEMBE",
+    "aciklama": "MERCİMEK ÇORBA,\nKIYMALI KARNABAHAR GRATEN,\nERİŞTE,\nSÜTLÜ TATLI\n",
+    "start": "2026-12-03 00:00:00",
+    "end": "2026-12-03 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4380",
+    "title": "ÇARŞAMBA",
+    "aciklama": "TOYGA ÇORBA,\nROSTO KÖFTE PÜRE,\nGARNİTÜRLÜ PİRİNÇ PİLAVI,\nMEYVE\n",
+    "start": "2026-12-02 00:00:00",
+    "end": "2026-12-02 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4379",
+    "title": "SALI",
+    "aciklama": "EZOGELİN ÇORBA,\nBEŞAMEL SOSLU SEBZELİ TAVUK,\nMAKARNA,\nYOĞURT\n",
+    "start": "2026-12-01 00:00:00",
+    "end": "2026-12-01 00:00:00",
+    "allDay": "1"
+  },
+  {
     "id": "4378",
     "title": "PAZARTESİ",
     "aciklama": "ŞEHRİYE ÇORBA,\nNOHUT,\nPİRİNÇ PİLAVI,\nTURŞU",
