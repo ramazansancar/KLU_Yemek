@@ -1,5 +1,77 @@
 [
   {
+    "id": "4401",
+    "title": "PERŞEMBE",
+    "aciklama": "MERCİMEK ÇORBA,\nPATATES OTURTMA,\nBULGUR PİLAVI,\nMEYVE",
+    "start": "2026-12-31 00:00:00",
+    "end": "2026-12-31 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4400",
+    "title": "ÇARŞAMBA",
+    "aciklama": "DOMATES ÇORBA,\nÇITIR TAVUK-ELMA DİLİM PATATES,\nŞEH. PİRİNÇ PİLAVI,\nYOĞURT",
+    "start": "2026-12-30 00:00:00",
+    "end": "2026-12-30 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4399",
+    "title": "SALI",
+    "aciklama": "TARHANA ÇORBA,\nHAMBURGER,\nPATATES KIZARTMASI,\nAYRAN",
+    "start": "2026-12-29 00:00:00",
+    "end": "2026-12-29 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4398",
+    "title": "PAZARTESİ",
+    "aciklama": "ŞEHRİYE ÇORBA,\nTAVUK DÖNER-SALATA,\nPİRİNÇ PİLAVI,\nPUDİNG",
+    "start": "2026-12-28 00:00:00",
+    "end": "2026-12-28 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4397",
+    "title": "CUMA",
+    "aciklama": "TARHANA ÇORBA,\nTAS KEBABI,\nPİRİNÇ PİLAVI,\nYOĞURT",
+    "start": "2026-12-25 00:00:00",
+    "end": "2026-12-25 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4396",
+    "title": "PERŞEMBE",
+    "aciklama": "EZOGELİN ÇORBA,\nETLİ MEVSİM TÜRLÜ,\nFIRIN MAKARNA,\nŞAMBALİ",
+    "start": "2026-12-24 00:00:00",
+    "end": "2026-12-24 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4395",
+    "title": "ÇARŞAMBA",
+    "aciklama": "DOMATESLİ ŞEHRİYE ÇORBA,\nTAVUK SOTE,\nPİRİNÇ PİLAVI,\nMEYVE",
+    "start": "2026-12-23 00:00:00",
+    "end": "2026-12-23 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4394",
+    "title": "SALI",
+    "aciklama": "MISIR ÇORBA,\nİZMİR KÖFTE,\nERİŞTE,\nAYRAN,",
+    "start": "2026-12-22 00:00:00",
+    "end": "2026-12-22 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4393",
+    "title": "PAZARTESİ",
+    "aciklama": "DÜĞÜN ÇORBA,\nNOHUT,\nPİRİNÇ PİLAVI,\nSÜTLÜ TATLI",
+    "start": "2026-12-21 00:00:00",
+    "end": "2026-12-21 00:00:00",
+    "allDay": "1"
+  },
+  {
     "id": "4392",
     "title": "CUMA",
     "aciklama": "ŞEHRİYE ÇORBA,\nORMAN KEBABI,\nBÖREK,\nMEYVE",

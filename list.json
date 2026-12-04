@@ -1,5 +1,50 @@
 [
   {
+    "day": "PERŞEMBE",
+    "date": "2026-12-31",
+    "content": "MERCİMEK ÇORBA,\nPATATES OTURTMA,\nBULGUR PİLAVI,\nMEYVE"
+  },
+  {
+    "day": "ÇARŞAMBA",
+    "date": "2026-12-30",
+    "content": "DOMATES ÇORBA,\nÇITIR TAVUK-ELMA DİLİM PATATES,\nŞEH. PİRİNÇ PİLAVI,\nYOĞURT"
+  },
+  {
+    "day": "SALI",
+    "date": "2026-12-29",
+    "content": "TARHANA ÇORBA,\nHAMBURGER,\nPATATES KIZARTMASI,\nAYRAN"
+  },
+  {
+    "day": "PAZARTESİ",
+    "date": "2026-12-28",
+    "content": "ŞEHRİYE ÇORBA,\nTAVUK DÖNER-SALATA,\nPİRİNÇ PİLAVI,\nPUDİNG"
+  },
+  {
+    "day": "CUMA",
+    "date": "2026-12-25",
+    "content": "TARHANA ÇORBA,\nTAS KEBABI,\nPİRİNÇ PİLAVI,\nYOĞURT"
+  },
+  {
+    "day": "PERŞEMBE",
+    "date": "2026-12-24",
+    "content": "EZOGELİN ÇORBA,\nETLİ MEVSİM TÜRLÜ,\nFIRIN MAKARNA,\nŞAMBALİ"
+  },
+  {
+    "day": "ÇARŞAMBA",
+    "date": "2026-12-23",
+    "content": "DOMATESLİ ŞEHRİYE ÇORBA,\nTAVUK SOTE,\nPİRİNÇ PİLAVI,\nMEYVE"
+  },
+  {
+    "day": "SALI",
+    "date": "2026-12-22",
+    "content": "MISIR ÇORBA,\nİZMİR KÖFTE,\nERİŞTE,\nAYRAN,"
+  },
+  {
+    "day": "PAZARTESİ",
+    "date": "2026-12-21",
+    "content": "DÜĞÜN ÇORBA,\nNOHUT,\nPİRİNÇ PİLAVI,\nSÜTLÜ TATLI"
+  },
+  {
     "day": "CUMA",
     "date": "2026-12-18",
     "content": "ŞEHRİYE ÇORBA,\nORMAN KEBABI,\nBÖREK,\nMEYVE"
