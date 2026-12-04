@@ -1,5 +1,85 @@
 [
   {
+    "id": "4392",
+    "title": "CUMA",
+    "aciklama": "ŞEHRİYE ÇORBA,\nORMAN KEBABI,\nBÖREK,\nMEYVE",
+    "start": "2026-12-18 00:00:00",
+    "end": "2026-12-18 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4391",
+    "title": "PERŞEMBE",
+    "aciklama": "MERCİMEK ÇORBA,\nKIYMALI ISPANAK GRATEN,\nPİRİNÇ PİLAVI,\nPUDİNG",
+    "start": "2026-12-17 00:00:00",
+    "end": "2026-12-17 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4390",
+    "title": "ÇARŞAMBA",
+    "aciklama": "EZOGELİN ÇORBA,\nKURU KÖFTE-ELMA DİLİM PATATES,\nERİŞTE,\nAYRAN\n",
+    "start": "2026-12-16 00:00:00",
+    "end": "2026-12-16 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4389",
+    "title": "SALI",
+    "aciklama": "TARHANA ÇORBA,\nKÖRİ SOSLU TAVUK,\nMAKARNA,\nYOĞURT",
+    "start": "2026-12-15 00:00:00",
+    "end": "2026-12-15 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4388",
+    "title": "PAZARTESİ",
+    "aciklama": "DOMATES ÇORBA,\nKURU FASULYE,\nPİRİNÇ PİLAVI,\nTULUMBA TATLI",
+    "start": "2026-12-14 00:00:00",
+    "end": "2026-12-14 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4387",
+    "title": "CUMA",
+    "aciklama": "SEBZE ÇORBA,\nKAĞIT KEBABI,\nMAKARNA,\nKABAK TATLISI",
+    "start": "2026-12-11 00:00:00",
+    "end": "2026-12-11 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4386",
+    "title": "PERŞEMBE",
+    "aciklama": "YAYLA ÇORBA,\nİÇLİ KÖFTE-PATATES PÜRE,\nBÖREK,\nAYRAN",
+    "start": "2026-12-10 00:00:00",
+    "end": "2026-12-10 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4385",
+    "title": "ÇARŞAMBA",
+    "aciklama": "EZOGELİN ÇORBA,\nHASANPAŞA KÖFTE,\nERİŞTE,\nYOĞURT",
+    "start": "2026-12-09 00:00:00",
+    "end": "2026-12-09 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4384",
+    "title": "SALI",
+    "aciklama": "BROKOLİ ÇORBA,\nPİLİÇ KEBAP-SALATA-LAVAŞ,\nŞEH. PİRİNÇ PİLAVI,\nMEYVE\n",
+    "start": "2026-12-08 00:00:00",
+    "end": "2026-12-08 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4383",
+    "title": "PAZARTESİ",
+    "aciklama": "TAVUKSUYU ÇORBA,\nYEŞİL MERCİMEK,\nFIRIN MAKARNA,\nPUDİNG",
+    "start": "2026-12-07 00:00:00",
+    "end": "2026-12-07 00:00:00",
+    "allDay": "1"
+  },
+  {
     "id": "4382",
     "title": "CUMA",
     "aciklama": "DOMATES ÇORBA,\nANKARA TAVA,\nYOĞURTLU KARIŞIK KIZARTMA,\nTAHİN HELVA\n",
