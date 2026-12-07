@@ -2,7 +2,7 @@
   {
     "id": "4401",
     "title": "PERŞEMBE",
-    "aciklama": "MERCİMEK ÇORBA,\nPATATES OTURTMA,\nBULGUR PİLAVI,\nMEYVE",
+    "aciklama": "MERCİMEK ÇORBA(140 kcal),\nPATATES OTURTMA(425 kcal),\nBULGUR PİLAVI(270 kcal),\nMEYVE(70 kcal)",
     "start": "2026-12-31 00:00:00",
     "end": "2026-12-31 00:00:00",
     "allDay": "1"
@@ -10,7 +10,7 @@
   {
     "id": "4400",
     "title": "ÇARŞAMBA",
-    "aciklama": "DOMATES ÇORBA,\nÇITIR TAVUK-ELMA DİLİM PATATES,\nŞEH. PİRİNÇ PİLAVI,\nYOĞURT",
+    "aciklama": "DOMATES ÇORBA(100 kcal),\nÇITIR TAVUK-ELMA DİLİM PATATES(505 kcal),\nŞEH. PİRİNÇ PİLAVI(380 kcal),\nYOĞURT(90 kcal)",
     "start": "2026-12-30 00:00:00",
     "end": "2026-12-30 00:00:00",
     "allDay": "1"
@@ -18,7 +18,7 @@
   {
     "id": "4399",
     "title": "SALI",
-    "aciklama": "TARHANA ÇORBA,\nHAMBURGER,\nPATATES KIZARTMASI,\nAYRAN",
+    "aciklama": "TARHANA ÇORBA(120 kcal),\nHAMBURGER(450 kcal),\nPATATES KIZARTMASI(240 kcal),\nAYRAN(60 kcal)",
     "start": "2026-12-29 00:00:00",
     "end": "2026-12-29 00:00:00",
     "allDay": "1"
@@ -26,7 +26,7 @@
   {
     "id": "4398",
     "title": "PAZARTESİ",
-    "aciklama": "ŞEHRİYE ÇORBA,\nTAVUK DÖNER-SALATA,\nPİRİNÇ PİLAVI,\nPUDİNG",
+    "aciklama": "ŞEHRİYE ÇORBA(110 kcal),\nTAVUK DÖNER-SALATA(345 kcal),\nPİRİNÇ PİLAVI(320 kcal),\nPUDİNG(110 kcal)",
     "start": "2026-12-28 00:00:00",
     "end": "2026-12-28 00:00:00",
     "allDay": "1"
@@ -34,7 +34,7 @@
   {
     "id": "4397",
     "title": "CUMA",
-    "aciklama": "TARHANA ÇORBA,\nTAS KEBABI,\nPİRİNÇ PİLAVI,\nYOĞURT",
+    "aciklama": "TARHANA ÇORBA(120 kcal),\nTAS KEBABI(410 kcal),\nPİRİNÇ PİLAVI(320 kcal),\nYOĞURT(70 kcal)",
     "start": "2026-12-25 00:00:00",
     "end": "2026-12-25 00:00:00",
     "allDay": "1"
@@ -42,7 +42,7 @@
   {
     "id": "4396",
     "title": "PERŞEMBE",
-    "aciklama": "EZOGELİN ÇORBA,\nETLİ MEVSİM TÜRLÜ,\nFIRIN MAKARNA,\nŞAMBALİ",
+    "aciklama": "EZOGELİN ÇORBA(120 kcal),\nETLİ MEVSİM TÜRLÜ(345 kcal),\nFIRIN MAKARNA(240 kcal),\nŞAMBALİ(360 kcal)",
     "start": "2026-12-24 00:00:00",
     "end": "2026-12-24 00:00:00",
     "allDay": "1"
@@ -50,7 +50,7 @@
   {
     "id": "4395",
     "title": "ÇARŞAMBA",
-    "aciklama": "DOMATESLİ ŞEHRİYE ÇORBA,\nTAVUK SOTE,\nPİRİNÇ PİLAVI,\nMEYVE",
+    "aciklama": "DOMATESLİ ŞEHRİYE ÇORBA(110 kcal),\nTAVUK SOTE(405 kcal),\nPİRİNÇ PİLAVI(320 kcal),\nMEYVE(70 kcal)",
     "start": "2026-12-23 00:00:00",
     "end": "2026-12-23 00:00:00",
     "allDay": "1"
@@ -58,7 +58,7 @@
   {
     "id": "4394",
     "title": "SALI",
-    "aciklama": "MISIR ÇORBA,\nİZMİR KÖFTE,\nERİŞTE,\nAYRAN,",
+    "aciklama": "MISIR ÇORBA(100 kcal),\nİZMİR KÖFTE(490 kcal),\nERİŞTE(245 kcal),\nAYRAN(60 kcal),",
     "start": "2026-12-22 00:00:00",
     "end": "2026-12-22 00:00:00",
     "allDay": "1"
@@ -66,7 +66,7 @@
   {
     "id": "4393",
     "title": "PAZARTESİ",
-    "aciklama": "DÜĞÜN ÇORBA,\nNOHUT,\nPİRİNÇ PİLAVI,\nSÜTLÜ TATLI",
+    "aciklama": "DÜĞÜN ÇORBA(110 kcal),\nNOHUT(210 kcal),\nPİRİNÇ PİLAVI(320 kcal),\nSÜTLÜ TATLI(110 kcal)",
     "start": "2026-12-21 00:00:00",
     "end": "2026-12-21 00:00:00",
     "allDay": "1"
@@ -74,7 +74,7 @@
   {
     "id": "4392",
     "title": "CUMA",
-    "aciklama": "ŞEHRİYE ÇORBA,\nORMAN KEBABI,\nBÖREK,\nMEYVE",
+    "aciklama": "ŞEHRİYE ÇORBA(110 kcal),\nORMAN KEBABI(410 kcal),\nBÖREK(130 kcal),\nMEYVE(70 kcal)",
     "start": "2026-12-18 00:00:00",
     "end": "2026-12-18 00:00:00",
     "allDay": "1"
@@ -82,7 +82,7 @@
   {
     "id": "4391",
     "title": "PERŞEMBE",
-    "aciklama": "MERCİMEK ÇORBA,\nKIYMALI ISPANAK GRATEN,\nPİRİNÇ PİLAVI,\nPUDİNG",
+    "aciklama": "MERCİMEK ÇORBA(140 kcal),\nKIYMALI ISPANAK GRATEN(290 kcal),\nPİRİNÇ PİLAVI(320 kcal),\nPUDİNG(110 kcal)",
     "start": "2026-12-17 00:00:00",
     "end": "2026-12-17 00:00:00",
     "allDay": "1"
@@ -90,7 +90,7 @@
   {
     "id": "4390",
     "title": "ÇARŞAMBA",
-    "aciklama": "EZOGELİN ÇORBA,\nKURU KÖFTE-ELMA DİLİM PATATES,\nERİŞTE,\nAYRAN\n",
+    "aciklama": "EZOGELİN ÇORBA(120 kcal),\nKURU KÖFTE-ELMA DİLİM PATATES(680 kcal),\nERİŞTE(245 kcal),\nAYRAN(60 kcal)\n",
     "start": "2026-12-16 00:00:00",
     "end": "2026-12-16 00:00:00",
     "allDay": "1"
@@ -98,7 +98,7 @@
   {
     "id": "4389",
     "title": "SALI",
-    "aciklama": "TARHANA ÇORBA,\nKÖRİ SOSLU TAVUK,\nMAKARNA,\nYOĞURT",
+    "aciklama": "TARHANA ÇORBA(120 kcal),\nKÖRİ SOSLU TAVUK(370 kcal),\nMAKARNA(175 kcal),\nYOĞURT(90 kcal)",
     "start": "2026-12-15 00:00:00",
     "end": "2026-12-15 00:00:00",
     "allDay": "1"
@@ -106,7 +106,7 @@
   {
     "id": "4388",
     "title": "PAZARTESİ",
-    "aciklama": "DOMATES ÇORBA,\nKURU FASULYE,\nPİRİNÇ PİLAVI,\nTULUMBA TATLI",
+    "aciklama": "DOMATES ÇORBA(100 kcal),\nKURU FASULYE(230 kcal),\nPİRİNÇ PİLAVI(320 kcal),\nTULUMBA TATLI(565 kcal)",
     "start": "2026-12-14 00:00:00",
     "end": "2026-12-14 00:00:00",
     "allDay": "1"
@@ -114,7 +114,7 @@
   {
     "id": "4387",
     "title": "CUMA",
-    "aciklama": "SEBZE ÇORBA,\nKAĞIT KEBABI,\nMAKARNA,\nKABAK TATLISI",
+    "aciklama": "SEBZE ÇORBA(100 kcal),\nKAĞIT KEBABI(430 kcal),\nMAKARNA(175 kcal),\nKABAK TATLISI(425 kcal)",
     "start": "2026-12-11 00:00:00",
     "end": "2026-12-11 00:00:00",
     "allDay": "1"
@@ -122,7 +122,7 @@
   {
     "id": "4386",
     "title": "PERŞEMBE",
-    "aciklama": "YAYLA ÇORBA,\nİÇLİ KÖFTE-PATATES PÜRE,\nBÖREK,\nAYRAN",
+    "aciklama": "YAYLA ÇORBA(115 kcal),\nİÇLİ KÖFTE-PATATES PÜRE(505 kcal),\nBÖREK(130 kcal),\nAYRAN(60 kcal)",
     "start": "2026-12-10 00:00:00",
     "end": "2026-12-10 00:00:00",
     "allDay": "1"
@@ -130,7 +130,7 @@
   {
     "id": "4385",
     "title": "ÇARŞAMBA",
-    "aciklama": "EZOGELİN ÇORBA,\nHASANPAŞA KÖFTE,\nERİŞTE,\nYOĞURT",
+    "aciklama": "EZOGELİN ÇORBA(120 kcal),\nHASANPAŞA KÖFTE(480 kcal),\nERİŞTE(245 kcal),\nYOĞURT(90 kcal)",
     "start": "2026-12-09 00:00:00",
     "end": "2026-12-09 00:00:00",
     "allDay": "1"
@@ -138,7 +138,7 @@
   {
     "id": "4384",
     "title": "SALI",
-    "aciklama": "BROKOLİ ÇORBA,\nPİLİÇ KEBAP-SALATA-LAVAŞ,\nŞEH. PİRİNÇ PİLAVI,\nMEYVE\n",
+    "aciklama": "BROKOLİ ÇORBA(100 kcal),\nPİLİÇ KEBAP-SALATA-LAVAŞ(460 kcal),\nŞEH. PİRİNÇ PİLAVI(380 kcal),\nMEYVE(70 kcal)\n",
     "start": "2026-12-08 00:00:00",
     "end": "2026-12-08 00:00:00",
     "allDay": "1"
@@ -146,7 +146,7 @@
   {
     "id": "4383",
     "title": "PAZARTESİ",
-    "aciklama": "TAVUKSUYU ÇORBA,\nYEŞİL MERCİMEK,\nFIRIN MAKARNA,\nPUDİNG",
+    "aciklama": "TAVUKSUYU ÇORBA (195 kcal),\nYEŞİL MERCİMEK (250 kcal),\nFIRIN MAKARNA (240 kcal),\nPUDİNG (110 kcal)",
     "start": "2026-12-07 00:00:00",
     "end": "2026-12-07 00:00:00",
     "allDay": "1"
@@ -154,7 +154,7 @@
   {
     "id": "4382",
     "title": "CUMA",
-    "aciklama": "DOMATES ÇORBA,\nANKARA TAVA,\nYOĞURTLU KARIŞIK KIZARTMA,\nTAHİN HELVA\n",
+    "aciklama": "DOMATES ÇORBA(100 kcal),\nANKARA TAVA(400 kcal),\nYOĞURTLU KARIŞIK KIZARTMA(320 kcal),\nTAHİN HELVA(530 kcal)\n",
     "start": "2026-12-04 00:00:00",
     "end": "2026-12-04 00:00:00",
     "allDay": "1"
@@ -162,7 +162,7 @@
   {
     "id": "4381",
     "title": "PERŞEMBE",
-    "aciklama": "MERCİMEK ÇORBA,\nKIYMALI KARNABAHAR GRATEN,\nERİŞTE,\nSÜTLÜ TATLI\n",
+    "aciklama": "MERCİMEK ÇORBA(140 kcal),\nKIYMALI KARNABAHAR GRATEN(295 kcal),\nERİŞTE(245 kcal),\nSÜTLÜ TATLI(110 kcal)\n",
     "start": "2026-12-03 00:00:00",
     "end": "2026-12-03 00:00:00",
     "allDay": "1"
@@ -170,7 +170,7 @@
   {
     "id": "4380",
     "title": "ÇARŞAMBA",
-    "aciklama": "TOYGA ÇORBA,\nROSTO KÖFTE PÜRE,\nGARNİTÜRLÜ PİRİNÇ PİLAVI,\nMEYVE\n",
+    "aciklama": "TOYGA ÇORBA(125 kcal),\nROSTO KÖFTE PÜRE(480 kcal),\nGARNİTÜRLÜ PİRİNÇ PİLAVI(360 kcal),\nMEYVE(70 kcal)\n",
     "start": "2026-12-02 00:00:00",
     "end": "2026-12-02 00:00:00",
     "allDay": "1"
@@ -178,7 +178,7 @@
   {
     "id": "4379",
     "title": "SALI",
-    "aciklama": "EZOGELİN ÇORBA,\nBEŞAMEL SOSLU SEBZELİ TAVUK,\nMAKARNA,\nYOĞURT\n",
+    "aciklama": "EZOGELİN ÇORBA(120 kcal),\nBEŞAMEL SOSLU SEBZELİ TAVUK(365 kcal),\nMAKARNA(175 kcal),\nYOĞURT(90 kcal)\n",
     "start": "2026-12-01 00:00:00",
     "end": "2026-12-01 00:00:00",
     "allDay": "1"
