@@ -1,5 +1,45 @@
 [
   {
+    "id": "4406",
+    "title": "CUMA",
+    "aciklama": "SEBZE ÇORBA(100 kcal),\nANKARA TAVA(400 kcal),\nYOĞURTLU KARIŞIK KIZARTMA(320 kcal),\nKABAK TATLISI(425 kcal)",
+    "start": "2027-01-08 00:00:00",
+    "end": "2027-01-08 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4405",
+    "title": "PERŞEMBE",
+    "aciklama": "MERCİMEK ÇORBA(140 kcal),\nKIYMALI KARNABAR GRATEN(335 kcal),\nPİRİNÇ PİLAVI(320 kcal),\nAYRAN(60 kcal)",
+    "start": "2027-01-07 00:00:00",
+    "end": "2027-01-07 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4404",
+    "title": "ÇARŞAMBA ",
+    "aciklama": "EZOGELİN ÇORBA(120 kcal),\nİZMİR KÖFTE(490 kcal),\nMAKARNA(175 kcal),\nYOĞURT(90 kcal)\n",
+    "start": "2027-01-06 00:00:00",
+    "end": "2027-01-06 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4403",
+    "title": "SALI  ",
+    "aciklama": "BROKOLİ ÇORBA(100 kcal),\nPİLİÇ KEBAP-SALATA-LAVAŞ(460 kcal),\nŞEH. PİRİNÇ PİLAVI(380 kcal),\nMEYVE(70 kcal)",
+    "start": "2027-01-05 00:00:00",
+    "end": "2027-01-05 00:00:00",
+    "allDay": "1"
+  },
+  {
+    "id": "4402",
+    "title": "PAZARTESİ",
+    "aciklama": "TAVUKSUYU ÇORBA(195 kcal),\nYEŞİL MERCİMEK(250 kcal),\nFIRIN MAKARNA(240 kcal),\nPUDİNG(110 kcal)",
+    "start": "2027-01-04 00:00:00",
+    "end": "2027-01-04 00:00:00",
+    "allDay": "1"
+  },
+  {
     "id": "4401",
     "title": "PERŞEMBE",
     "aciklama": "MERCİMEK ÇORBA(140 kcal),\nPATATES OTURTMA(425 kcal),\nBULGUR PİLAVI(270 kcal),\nMEYVE(70 kcal)",

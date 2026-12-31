@@ -1,5 +1,30 @@
 [
   {
+    "day": "CUMA",
+    "date": "2027-01-08",
+    "content": "SEBZE ÇORBA(100 kcal),\nANKARA TAVA(400 kcal),\nYOĞURTLU KARIŞIK KIZARTMA(320 kcal),\nKABAK TATLISI(425 kcal)"
+  },
+  {
+    "day": "PERŞEMBE",
+    "date": "2027-01-07",
+    "content": "MERCİMEK ÇORBA(140 kcal),\nKIYMALI KARNABAR GRATEN(335 kcal),\nPİRİNÇ PİLAVI(320 kcal),\nAYRAN(60 kcal)"
+  },
+  {
+    "day": "ÇARŞAMBA ",
+    "date": "2027-01-06",
+    "content": "EZOGELİN ÇORBA(120 kcal),\nİZMİR KÖFTE(490 kcal),\nMAKARNA(175 kcal),\nYOĞURT(90 kcal)"
+  },
+  {
+    "day": "SALI  ",
+    "date": "2027-01-05",
+    "content": "BROKOLİ ÇORBA(100 kcal),\nPİLİÇ KEBAP-SALATA-LAVAŞ(460 kcal),\nŞEH. PİRİNÇ PİLAVI(380 kcal),\nMEYVE(70 kcal)"
+  },
+  {
+    "day": "PAZARTESİ",
+    "date": "2027-01-04",
+    "content": "TAVUKSUYU ÇORBA(195 kcal),\nYEŞİL MERCİMEK(250 kcal),\nFIRIN MAKARNA(240 kcal),\nPUDİNG(110 kcal)"
+  },
+  {
     "day": "PERŞEMBE",
     "date": "2026-12-31",
     "content": "MERCİMEK ÇORBA(140 kcal),\nPATATES OTURTMA(425 kcal),\nBULGUR PİLAVI(270 kcal),\nMEYVE(70 kcal)"
